@@ -48,8 +48,8 @@ Follow these steps to set up the environment and install the necessary dependenc
 
 **1. Clone the repository (if applicable)**
 ```bash
-git clone <your-repo-url>
-cd <your-repo-directory>
+git clone https://github.com/dreytengan/efficio-DEtask.git
+cd efficio-DEtask
 ```
 
 **2. Create and activate a virtual environment**
