@@ -48,8 +48,8 @@ Follow these steps to set up the environment and install the necessary dependenc
 
 **1. Clone the repository (if applicable)**
 ```bash
-git clone https://github.com/dreytengan/efficio-DEtask.git
-cd efficio-DEtask
+git clone https://github.com/dreytengan/DataEngineeringTask.git
+cd DataEngineeringTask
 ```
 
 **2. Create and activate a virtual environment**
